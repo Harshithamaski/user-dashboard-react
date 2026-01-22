@@ -1,0 +1,99 @@
+/* App wrapper */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf5);
+  color: #222;
+}
+
+/* Main title */
+.App h1 {
+  margin-bottom: 20px;
+  color: #1f3c88;
+}
+
+/* Layout for content blocks */
+.dashboard-container {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Card look */
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  color: #1f3c88;
+}
+
+/* Status text */
+.status {
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.status.logged-in {
+  color: #16a34a;
+}
+
+.status.logged-out {
+  color: #b91c1c;
+}
+
+/* Forms, inputs, buttons */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input[type="text"] {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+button[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #1d4ed8;
+}
+
+button.logout-btn {
+  background-color: #ef4444;
+  color: white;
+  margin-top: 8px;
+}
+
+button.logout-btn:hover {
+  background-color: #dc2626;
+}
+
